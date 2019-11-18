@@ -1,0 +1,22 @@
+Welcome to the texadel wiki!
+
+For proper run jira-plugin projects:
+
+1. Add next lines to pom.xml file:
+
+<pre>
+<pluginRepositories>
+   <pluginRepository>
+	  <id>atlassian-public</id>
+	  <url>https://m2proxy.atlassian.com/repository/public/</url>
+	  <releases>
+		 <enabled>true</enabled>
+	  </releases>
+	  <snapshots>
+		 <enabled>true</enabled>
+	  </snapshots>
+   </pluginRepository>
+</pluginRepositories>
+</pre>
+
+2. Make "mvn clean compile" for errors, but it's should work.
